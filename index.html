@@ -1,35 +1,46 @@
 <!DOCTYPE html>
-<html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./css/index.css" />
-    <title>Portfolio</title>
-  </head>
+<html lang="en">
 
-  <body>
-    <header>
-      <h1>Дарья Непринцева</h1>
-    </header>
-    <main>
-      <table>
-        <tr>
-          <td class="menu">
-            <a href="./aboutme.html">Обо мне</a>
-            <a href="./skills.html">Навыки</a>
-            <a href="./education.html">Образование</a>
-            <a href="./contacts.html">Контакты</a>
-          </td>
-          <td class="text">
-            <h2>Привет!</h2>
-            <img alt="Кот" src="images/cat.png" />
-          </td>
-        </tr>
-      </table>
-    </main>
-    <footer>
-      <h3>2025 <a href="https://github.com/mdirect">GitHub</a></h3>
-    </footer>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <link href="./css/index.css" rel="stylesheet">
+    <script defer src="index.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <title>Elbrus Super Form</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="mainHeading">Elbrus Super Form</h1>
+        <main>
+            <div class="form">
+                <form>
+                    <label for="name">Name</label>
+                    <input class="name" id="name" type="text">
+
+                    <label for="secondName">Second name</label>
+                    <input class="secondName" id="secondName" type="text">
+
+                    <label for="email">Email</label>
+                    <input class="email" id="email" type="email">
+
+                    <label for="login">Login</label>
+                    <input class="login" id="login" type="text">
+
+                    <button class="btn add">Отправить</button>
+                </form>
+                <button class="btn clear">Очистить localStorage</button>
+            </div>
+
+            <div class="mainUsers">
+                <h3>Users:</h3>
+                <div class="users"></div>
+            </div>
+        </main>
+
+    </div>
+</body>
+
 </html>
